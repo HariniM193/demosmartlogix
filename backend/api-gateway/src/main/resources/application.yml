@@ -1,0 +1,103 @@
+server:
+  port: 8765
+
+spring:
+  application:
+    name: api-gateway
+  profiles:
+    active: api-gateway
+  main:
+    allow-bean-definition-overriding: true
+  config:
+    import: "optional:configserver:http://localhost:8888"
+  cloud:
+    gateway:
+      globalcors:
+        cors-configurations:
+          '[/**]':
+            allowedOriginPatterns: "*"
+            allowedMethods: "*"
+            allowedHeaders: "*"
+            allowCredentials: true
+      routes:
+        # 1. Auth Service
+        - id: auth-service-route
+          uri: lb://auth-service
+          predicates:
+            - Path=/api/auth/**
+
+        # 2. Manager Service
+        - id: manager-service-route
+          uri: lb://manager-service
+          predicates:
+            - Path=/manager-service/**
+          filters:
+            - Authentication
+            - StripPrefix=1
+
+        # 3. Pricing Rule Service
+        - id: pricingrule-service-route
+          uri: lb://pricingrule-service
+          predicates:
+            - Path=/pricingrule-service/**
+          filters:
+            - Authentication
+            - StripPrefix=1
+
+        # 4. Manifest Service
+        - id: manifest-service-route
+          uri: lb://manifest-service
+          predicates:
+            - Path=/manifest-service/**
+          filters:
+            - Authentication
+            - StripPrefix=1
+
+        # 5. Driver Service
+        - id: driver-service-route
+          uri: lb://driver-service
+          predicates:
+            - Path=/driver-service/**
+          filters:
+            - Authentication
+            - StripPrefix=1
+
+        # 6. Carrier Adapter Service
+        - id: carrieradapter-service-route
+          uri: lb://carrieradapter-service
+          predicates:
+            - Path=/carrieradapter-service/**
+          filters:
+            - Authentication
+            - StripPrefix=1
+
+        # 7. Carrier Service
+        - id: carrier-service-route
+          uri: lb://carrier-service
+          predicates:
+            - Path=/carrier-service/**
+          filters:
+            - Authentication
+            - StripPrefix=1
+
+        # 8. Reporting Service
+        - id: reporting-service-route
+          uri: lb://reporting-service
+          predicates:
+            - Path=/reporting-service/**
+          filters:
+            - Authentication
+            - StripPrefix=1
+
+jwt:
+  secret: SmartLogixMember2SecretKey2024XYZABCDEFabcdef
+  expiration: 86400000
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+    registry-fetch-interval-seconds: 5
+  instance:
+    prefer-ip-address: true
+    instance-id: ${spring.application.name}:${server.port}:${random.value}

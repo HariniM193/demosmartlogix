@@ -1,0 +1,28 @@
+2026-05-27 17:25:39 INFO  c.c.smartlogix.SmartLogixApplication - The following 1 profile is active: "manager-service"
+2026-05-27 17:25:41 DEBUG c.c.smartlogix.security.JwtFilter - Filter 'jwtFilter' configured for use
+2026-05-27 17:28:46 INFO  c.c.smartlogix.SmartLogixApplication - The following 1 profile is active: "manager-service"
+2026-05-27 17:28:48 DEBUG c.c.smartlogix.security.JwtFilter - Filter 'jwtFilter' configured for use
+2026-05-27 17:28:52 INFO  c.c.smartlogix.SmartLogixApplication - Started SmartLogixApplication in 7.658 seconds (process running for 8.667)
+2026-05-27 17:28:52 INFO  c.c.smartlogix.SmartLogixApplication - ================================================
+2026-05-27 17:28:52 INFO  c.c.smartlogix.SmartLogixApplication - SmartLogix Last-Mile Orchestration is STARTING
+2026-05-27 17:28:52 INFO  c.c.smartlogix.SmartLogixApplication - Base Package: com.cognizant.smartlogix
+2026-05-27 17:28:52 INFO  c.c.smartlogix.SmartLogixApplication - ================================================
+2026-05-27 17:29:28 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-27 17:29:28 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-27 17:29:28 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-27 17:29:28 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-27 17:29:28 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-27 17:29:28 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-27 17:31:08 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-27 17:31:08 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-27 17:31:08 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-27 17:31:08 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-27 17:31:08 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-27 17:31:08 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-27 17:55:26 INFO  c.c.s.ReportingServiceApplication - The following 1 profile is active: "reporting-service"
+2026-05-27 17:55:30 DEBUG c.c.s.security.HeaderAuthFilter - Filter 'headerAuthFilter' configured for use
+2026-05-27 17:55:37 INFO  c.c.s.ReportingServiceApplication - Started ReportingServiceApplication in 12.934 seconds (process running for 14.226)
+2026-05-27 17:55:37 INFO  c.c.s.ReportingServiceApplication - ================================================
+2026-05-27 17:55:37 INFO  c.c.s.ReportingServiceApplication - SmartLogix Last-Mile Orchestration is STARTING
+2026-05-27 17:55:37 INFO  c.c.s.ReportingServiceApplication - Base Package: com.cognizant.smartlogix
+2026-05-27 17:55:37 INFO  c.c.s.ReportingServiceApplication - ================================================

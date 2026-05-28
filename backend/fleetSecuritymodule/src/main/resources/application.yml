@@ -1,0 +1,43 @@
+spring:
+  application:
+    name: auth-service
+  profiles:
+    active: auth-service
+  config:
+    import: "optional:configserver:http://localhost:8888"
+  main:
+    allow-bean-definition-overriding: true
+
+  # Fallback datasource — used when Config Server is not available.
+  # When the Config Server IS running it supplies these values and overrides these.
+  datasource:
+    url: jdbc:mysql://localhost:3306/smartlogix_auth2?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+    username: root
+    password: 1234
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      maximum-pool-size: 10
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    open-in-view: false
+
+  flyway:
+    enabled: true
+    validate-on-migrate: false
+    locations: classpath:auth-db/migration
+    baseline-on-migrate: true
+    out-of-order: true
+
+server:
+  port: 8081
+
+jwt:
+  secret: "SmartLogixMember2SecretKey2024XYZABCDEFabcdef"
+  expiration: 86400000
+
+smartlogix:
+  auth:
+    enabled: true

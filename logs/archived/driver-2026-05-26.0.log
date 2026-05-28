@@ -1,0 +1,7 @@
+2026-05-26 17:20:02 INFO  c.c.smartlogix.SmartLogixApplication - The following 1 profile is active: "manager-service"
+2026-05-26 17:20:04 DEBUG c.c.smartlogix.security.JwtFilter - Filter 'jwtFilter' configured for use
+2026-05-26 17:20:10 INFO  c.c.smartlogix.SmartLogixApplication - Started SmartLogixApplication in 10.019 seconds (process running for 11.788)
+2026-05-26 17:20:10 INFO  c.c.smartlogix.SmartLogixApplication - ================================================
+2026-05-26 17:20:10 INFO  c.c.smartlogix.SmartLogixApplication - SmartLogix Last-Mile Orchestration is STARTING
+2026-05-26 17:20:10 INFO  c.c.smartlogix.SmartLogixApplication - Base Package: com.cognizant.smartlogix
+2026-05-26 17:20:10 INFO  c.c.smartlogix.SmartLogixApplication - ================================================

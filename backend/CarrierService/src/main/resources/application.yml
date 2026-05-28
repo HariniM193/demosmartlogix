@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: carrier-service
+  profiles:
+    active: carrier-service
+  config:
+    import: "configserver:http://localhost:8888"
+  main:
+    allow-bean-definition-overriding: true
+  flyway:
+    validate-on-migrate: false
+
+server:
+  port: 8082
+
+auth:
+  service:
+    url: http://localhost:8081
+
+jwt:
+  secret: SmartLogixMember2SecretKey2024XYZABCDEFabcdef
+  expiration: 86400000

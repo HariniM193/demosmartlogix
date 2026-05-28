@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: pricingrule-service
+  profiles:
+    active: pricingrule-service
+  config:
+    import: "optional:configserver:http://localhost:8888"
+  main:
+    allow-bean-definition-overriding: true
+
+server:
+  port: 8086
+
+jwt:
+  secret: SmartLogixMember2SecretKey2024XYZABCDEFabcdef
+  expiration: 86400000

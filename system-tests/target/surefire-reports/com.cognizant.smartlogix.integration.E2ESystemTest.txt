@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.cognizant.smartlogix.integration.E2ESystemTest
+-------------------------------------------------------------------------------
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.089 s -- in com.cognizant.smartlogix.integration.E2ESystemTest

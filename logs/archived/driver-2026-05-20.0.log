@@ -1,0 +1,319 @@
+2026-05-20 17:04:10 INFO  c.c.smartlogix.SmartLogixApplication - The following 1 profile is active: "manager-service"
+2026-05-20 17:04:13 DEBUG c.c.smartlogix.security.JwtFilter - Filter 'jwtFilter' configured for use
+2026-05-20 17:04:17 INFO  c.c.smartlogix.SmartLogixApplication - Started SmartLogixApplication in 9.326 seconds (process running for 11.07)
+2026-05-20 17:04:17 INFO  c.c.smartlogix.SmartLogixApplication - ================================================
+2026-05-20 17:04:17 INFO  c.c.smartlogix.SmartLogixApplication - SmartLogix Last-Mile Orchestration is STARTING
+2026-05-20 17:04:17 INFO  c.c.smartlogix.SmartLogixApplication - Base Package: com.cognizant.smartlogix
+2026-05-20 17:04:17 INFO  c.c.smartlogix.SmartLogixApplication - ================================================
+2026-05-20 17:05:12 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:05:12 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:05:18 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:05:18 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:05:27 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:05:27 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:05:28 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:05:28 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:06:37 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:06:37 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:06:37 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:06:37 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:07:20 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:07:20 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:07:38 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:07:38 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:07:49 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:07:49 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:09:40 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:10:44 INFO  c.c.smartlogix.SmartLogixApplication - The following 1 profile is active: "manager-service"
+2026-05-20 17:10:46 DEBUG c.c.smartlogix.security.JwtFilter - Filter 'jwtFilter' configured for use
+2026-05-20 17:10:50 INFO  c.c.smartlogix.SmartLogixApplication - Started SmartLogixApplication in 6.574 seconds (process running for 7.557)
+2026-05-20 17:10:50 INFO  c.c.smartlogix.SmartLogixApplication - ================================================
+2026-05-20 17:10:50 INFO  c.c.smartlogix.SmartLogixApplication - SmartLogix Last-Mile Orchestration is STARTING
+2026-05-20 17:10:50 INFO  c.c.smartlogix.SmartLogixApplication - Base Package: com.cognizant.smartlogix
+2026-05-20 17:10:50 INFO  c.c.smartlogix.SmartLogixApplication - ================================================
+2026-05-20 17:10:59 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:10:59 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:10:59 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:10:59 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:11:15 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:11:15 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:11:19 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:11:20 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:11:22 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:11:22 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:11:42 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:11:42 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:12:23 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:12:23 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:12:23 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:12:23 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:12:37 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:12:37 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:12:46 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:12:46 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:13:41 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:13:41 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:13:53 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:13:53 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:13:53 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:13:53 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:13:57 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:13:57 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:14:07 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:14:07 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:14:07 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:14:07 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:15:08 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:15:08 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:15:12 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:15:12 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:15:12 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:15:12 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:15:16 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:15:16 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:15:16 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:15:16 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:16:06 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:16:06 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:16:07 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:16:07 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:16:14 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:16:14 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:16:14 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:16:14 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:17:53 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:17:53 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:18:04 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:18:04 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:18:04 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:18:04 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:18:07 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:18:07 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:18:07 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:18:07 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:18:48 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:18:48 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:18:49 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:18:49 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:18:55 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:18:55 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:19:18 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:19:18 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:19:20 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:19:20 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:19:22 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:19:22 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:19:22 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:19:22 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:19:52 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:19:52 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:19:52 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:19:52 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:20:20 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:20:20 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:20:20 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:20:20 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:20:27 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:20:27 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:20:27 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:20:27 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:26:01 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:26:01 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:26:03 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:26:03 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:26:07 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:26:07 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:26:07 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:26:07 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:26:17 INFO  c.c.s.s.impl.ServiceZoneServiceImpl - Updating status of Service Zone ZONE-SOUTH to INACTIVE
+2026-05-20 17:26:19 INFO  c.c.s.s.impl.ServiceZoneServiceImpl - Updating status of Service Zone ZONE-SOUTH to ACTIVE
+2026-05-20 17:26:27 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:26:27 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:26:31 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:26:31 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:26:31 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:26:31 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:26:36 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:26:36 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:26:44 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:26:44 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:26:47 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:26:47 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:28:07 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:28:07 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:28:07 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:28:07 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:28:10 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:28:10 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:28:11 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:28:11 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:29:59 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:29:59 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:30:01 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:30:01 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:32:02 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:32:02 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:32:05 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:32:05 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:32:23 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:32:23 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:32:23 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:32:23 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:32:30 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:32:30 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:32:32 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:32:32 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:33:17 INFO  c.c.s.s.impl.FulfillmentServiceImpl - Processing fulfillment for Order ID: 1001
+2026-05-20 17:33:17 INFO  c.c.s.s.impl.FulfillmentServiceImpl - Fulfillment created successfully with System ID: ea4c54e3-8649-4b53-8491-218ceb9ab42a
+2026-05-20 17:33:23 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:33:23 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:37:34 INFO  c.c.s.ManifestServiceApplication - The following 1 profile is active: "manifest-service"
+2026-05-20 17:37:37 DEBUG c.c.smartlogix.security.JwtFilter - Filter 'jwtFilter' configured for use
+2026-05-20 17:37:44 INFO  c.c.s.ManifestServiceApplication - Started ManifestServiceApplication in 12.151 seconds (process running for 13.504)
+2026-05-20 17:37:44 INFO  c.c.s.ManifestServiceApplication - ================================================
+2026-05-20 17:37:44 INFO  c.c.s.ManifestServiceApplication - SmartLogix Last-Mile Orchestration is STARTING
+2026-05-20 17:37:44 INFO  c.c.s.ManifestServiceApplication - Base Package: com.cognizant.smartlogix
+2026-05-20 17:37:44 INFO  c.c.s.ManifestServiceApplication - ================================================
+2026-05-20 17:38:06 DEBUG c.c.s.service.impl.DepotServiceImpl - Checking if depot exists with ID: 1
+2026-05-20 17:38:06 DEBUG c.c.s.s.impl.ManifestServiceImpl - Depot 1 validated successfully
+2026-05-20 17:38:06 DEBUG c.c.s.s.impl.ManifestServiceImpl - Vehicle V-001 validated successfully
+2026-05-20 17:38:06 DEBUG c.c.s.s.impl.ManifestServiceImpl - Driver D-001 validated successfully
+2026-05-20 17:38:06 INFO  c.c.s.s.impl.ManifestServiceImpl - All external entities validated successfully
+2026-05-20 17:38:07 DEBUG c.c.s.s.impl.ManifestServiceImpl - Fulfillment ea4c54e3-8649-4b53-8491-218ceb9ab42a validated successfully
+2026-05-20 17:38:07 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:38:07 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:38:38 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:38:38 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:38:38 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:38:38 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:38:50 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:38:50 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:38:55 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:38:55 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:39:01 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:39:01 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:39:17 WARN  c.c.s.s.impl.ManifestServiceImpl - Error validating fulfillment ea4c54e3-8649-4b53-8491-218ceb9ab42a: Fulfillment 'ea4c54e3-8649-4b53-8491-218ceb9ab42a' is already assigned to an active manifest. Cancel or complete that manifest first.
+2026-05-20 17:39:33 DEBUG c.c.s.s.impl.ManifestServiceImpl - Driver D-002 validated successfully
+2026-05-20 17:39:34 WARN  c.c.s.s.impl.ManifestServiceImpl - Error validating fulfillment ea4c54e3-8649-4b53-8491-218ceb9ab42a: Fulfillment 'ea4c54e3-8649-4b53-8491-218ceb9ab42a' is already assigned to an active manifest. Cancel or complete that manifest first.
+2026-05-20 17:39:38 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:39:39 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:40:12 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:40:12 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:40:12 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:40:12 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:40:17 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:40:17 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:40:33 WARN  c.c.s.s.impl.ManifestServiceImpl - Error validating fulfillment ea4c54e3-8649-4b53-8491-218ceb9ab42a: Fulfillment 'ea4c54e3-8649-4b53-8491-218ceb9ab42a' is already assigned to an active manifest. Cancel or complete that manifest first.
+2026-05-20 17:40:56 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:40:56 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:41:26 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:41:26 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:41:26 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:41:26 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:41:29 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:41:29 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:41:39 DEBUG c.c.s.s.impl.ManifestServiceImpl - Driver D-001 validated successfully
+2026-05-20 17:41:39 WARN  c.c.s.s.impl.ManifestServiceImpl - Error validating fulfillment ea4c54e3-8649-4b53-8491-218ceb9ab42a: Fulfillment 'ea4c54e3-8649-4b53-8491-218ceb9ab42a' is already assigned to an active manifest. Cancel or complete that manifest first.
+2026-05-20 17:41:50 DEBUG c.c.s.s.impl.ManifestServiceImpl - Driver D-001 validated successfully
+2026-05-20 17:41:50 WARN  c.c.s.s.impl.ManifestServiceImpl - Error validating fulfillment ea4c54e3-8649-4b53-8491-218ceb9ab42a: Fulfillment 'ea4c54e3-8649-4b53-8491-218ceb9ab42a' is already assigned to an active manifest. Cancel or complete that manifest first.
+2026-05-20 17:41:53 DEBUG c.c.s.s.impl.ManifestServiceImpl - Driver D-001 validated successfully
+2026-05-20 17:41:53 WARN  c.c.s.s.impl.ManifestServiceImpl - Error validating fulfillment ea4c54e3-8649-4b53-8491-218ceb9ab42a: Fulfillment 'ea4c54e3-8649-4b53-8491-218ceb9ab42a' is already assigned to an active manifest. Cancel or complete that manifest first.
+2026-05-20 17:41:59 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:41:59 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:43:08 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:43:08 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:43:08 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:43:08 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:43:14 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:43:14 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:43:20 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:43:20 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:45:55 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:45:55 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:45:55 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:45:55 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:45:59 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:45:59 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:46:02 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:46:02 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:46:02 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:46:02 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:46:05 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:46:05 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:46:31 INFO  c.c.s.s.impl.FulfillmentServiceImpl - Processing fulfillment for Order ID: 1002
+2026-05-20 17:46:31 INFO  c.c.s.s.impl.FulfillmentServiceImpl - Fulfillment created successfully with System ID: 3a788f74-08e6-4b1f-b729-46bc12a90ff4
+2026-05-20 17:46:37 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:46:37 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:46:38 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:46:38 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:46:42 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:46:42 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:47:09 DEBUG c.c.s.service.impl.DepotServiceImpl - Checking if depot exists with ID: 1
+2026-05-20 17:47:09 DEBUG c.c.s.s.impl.ManifestServiceImpl - Depot 1 validated successfully
+2026-05-20 17:47:09 DEBUG c.c.s.s.impl.ManifestServiceImpl - Vehicle V-001 validated successfully
+2026-05-20 17:47:09 DEBUG c.c.s.s.impl.ManifestServiceImpl - Driver D-001 validated successfully
+2026-05-20 17:47:09 INFO  c.c.s.s.impl.ManifestServiceImpl - All external entities validated successfully
+2026-05-20 17:47:09 WARN  c.c.s.s.impl.ManifestServiceImpl - Error validating fulfillment : 3a788f74-08e6-4b1f-b729-46bc12a90ff4: Fulfillment ID: : 3a788f74-08e6-4b1f-b729-46bc12a90ff4 not found
+2026-05-20 17:47:18 DEBUG c.c.s.service.impl.DepotServiceImpl - Checking if depot exists with ID: 1
+2026-05-20 17:47:18 DEBUG c.c.s.s.impl.ManifestServiceImpl - Depot 1 validated successfully
+2026-05-20 17:47:18 DEBUG c.c.s.s.impl.ManifestServiceImpl - Vehicle V-001 validated successfully
+2026-05-20 17:47:18 DEBUG c.c.s.s.impl.ManifestServiceImpl - Driver D-001 validated successfully
+2026-05-20 17:47:18 INFO  c.c.s.s.impl.ManifestServiceImpl - All external entities validated successfully
+2026-05-20 17:47:18 DEBUG c.c.s.s.impl.ManifestServiceImpl - Fulfillment 3a788f74-08e6-4b1f-b729-46bc12a90ff4 validated successfully
+2026-05-20 17:47:18 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:47:18 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:47:23 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:47:23 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:47:37 WARN  c.c.s.s.impl.ManifestServiceImpl - Error validating fulfillment 3a788f74-08e6-4b1f-b729-46bc12a90ff4: Fulfillment '3a788f74-08e6-4b1f-b729-46bc12a90ff4' is already assigned to an active manifest. Cancel or complete that manifest first.
+2026-05-20 17:47:43 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:47:43 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:49:29 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:49:29 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:49:29 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:49:29 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:49:33 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:49:33 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:49:52 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:49:52 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:50:53 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:50:54 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:51:12 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:51:12 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:51:30 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:51:30 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:52:17 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:52:17 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:52:17 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:52:17 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:52:19 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:52:19 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:52:31 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:52:32 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:52:58 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:52:58 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:52:58 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:52:58 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:53:20 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:53:20 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:54:48 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:54:48 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:54:49 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:54:49 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:58:01 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:58:01 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:58:01 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:58:01 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:58:02 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:58:02 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 17:58:39 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:58:39 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 17:58:39 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 17:58:39 DEBUG c.c.s.s.impl.ServiceZoneServiceImpl - Fetching all Service Zones
+2026-05-20 18:01:09 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 18:01:09 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 18:02:45 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 18:02:45 DEBUG c.c.s.s.impl.MerchantServiceImpl - Fetching all merchants
+2026-05-20 18:02:52 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 18:02:52 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 18:14:36 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
+2026-05-20 18:14:36 DEBUG c.c.s.service.impl.DepotServiceImpl - Fetching all depots
