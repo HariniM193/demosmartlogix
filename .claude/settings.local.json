@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\2485108\\\\Desktop\\\\micro 2\" -Recurse -Directory)",
+      "Bash(Select-Object -ExpandProperty FullName)",
+      "Bash(Sort-Object)",
+      "Bash(grep -E \"\\\\.java$\")",
+      "Bash(npx tsc *)",
+      "Bash(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\2485108\\\\Desktop\\\\micro 2\\\\frontend\\\\src\\\\pages\\\\dashboard\\\\customer\")",
+      "Bash(Out-Null)",
+      "Bash(Write-Host \"done\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\2485108\\\\Desktop\\\\micro 2\\\\frontend\\\\src\\\\pages\\\\dashboard\\\\customer\")",
+      "Bash(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\2485108\\\\Desktop\\\\micro 2\\\\frontend\\\\src\\\\pages\\\\dashboard\\\\logistics\")",
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\2485108\\\\Desktop\\\\micro 2\\\\frontend\\\\src\\\\pages\\\\dashboard\\\\merchant\" | ForEach-Object { $lines = \\(Get-Content $_.FullName | Measure-Object -Line\\).Lines; \"{0,-35} {1,5} lines\" -f $_.Name, $lines }; $shell = \\(Get-Content \"C:\\\\Users\\\\2485108\\\\Desktop\\\\micro 2\\\\frontend\\\\src\\\\pages\\\\dashboard\\\\MerchantPortal.tsx\" | Measure-Object -Line\\).Lines; Write-Host \"MerchantPortal.tsx \\(shell\\): $shell lines\")"
+    ]
+  }
+}

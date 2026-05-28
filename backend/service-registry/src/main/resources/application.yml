@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: service-registry
+  config:
+    import: optional:configserver:http://localhost:8888
+
+server:
+  port: 8761
+
+eureka:
+  instance:
+    hostname: localhost
+  client:
+    # Since this is the registry itself, it shouldn't fetch or register with itself
+    fetch-registry: false
+    register-with-eureka: false

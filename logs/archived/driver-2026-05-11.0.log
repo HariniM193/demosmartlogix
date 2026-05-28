@@ -1,0 +1,250 @@
+2026-05-07 08:52:56 INFO  c.c.s.DriverServiceApplication - Starting DriverServiceApplication using Java 21 with PID 27068 (C:\SmartLogix_Micro_Kamal\backend\Driver_Service\target\classes started by 2485108 in C:\SmartLogix_Micro_Kamal)
+2026-05-07 08:52:56 DEBUG c.c.s.DriverServiceApplication - Running with Spring Boot v4.0.4, Spring v7.0.6
+2026-05-07 08:52:56 INFO  c.c.s.DriverServiceApplication - The following 1 profile is active: "local"
+2026-05-07 08:53:16 INFO  c.c.s.DriverServiceApplication - Started DriverServiceApplication in 21.594 seconds (process running for 24.573)
+2026-05-07 08:53:16 INFO  c.c.s.DriverServiceApplication - ================================================
+2026-05-07 08:53:16 INFO  c.c.s.DriverServiceApplication - SmartLogix Last-Mile Orchestration is STARTING
+2026-05-07 08:53:16 INFO  c.c.s.DriverServiceApplication - Base Package: com.cognizant.smartlogix
+2026-05-07 08:53:16 INFO  c.c.s.DriverServiceApplication - ================================================
+2026-05-07 09:06:43 INFO  c.c.s.DriverServiceApplication - Starting DriverServiceApplication using Java 21 with PID 30084 (C:\SmartLogix_Micro_Kamal\backend\Driver_Service\target\classes started by 2485108 in C:\SmartLogix_Micro_Kamal)
+2026-05-07 09:06:43 DEBUG c.c.s.DriverServiceApplication - Running with Spring Boot v4.0.4, Spring v7.0.6
+2026-05-07 09:06:43 INFO  c.c.s.DriverServiceApplication - The following 1 profile is active: "local"
+2026-05-07 09:07:05 INFO  c.c.s.DriverServiceApplication - Started DriverServiceApplication in 23.746 seconds (process running for 27.631)
+2026-05-07 09:07:05 INFO  c.c.s.DriverServiceApplication - ================================================
+2026-05-07 09:07:05 INFO  c.c.s.DriverServiceApplication - SmartLogix Last-Mile Orchestration is STARTING
+2026-05-07 09:07:05 INFO  c.c.s.DriverServiceApplication - Base Package: com.cognizant.smartlogix
+2026-05-07 09:07:05 INFO  c.c.s.DriverServiceApplication - ================================================
+2026-05-07 09:10:10 INFO  c.c.s.DriverServiceApplication - Starting DriverServiceApplication using Java 21 with PID 29856 (C:\SmartLogix_Micro_Kamal\backend\Driver_Service\target\classes started by 2485108 in C:\SmartLogix_Micro_Kamal)
+2026-05-07 09:10:10 DEBUG c.c.s.DriverServiceApplication - Running with Spring Boot v4.0.4, Spring v7.0.6
+2026-05-07 09:10:10 INFO  c.c.s.DriverServiceApplication - The following 1 profile is active: "local"
+2026-05-07 09:10:31 INFO  c.c.s.DriverServiceApplication - Started DriverServiceApplication in 22.728 seconds (process running for 26.056)
+2026-05-07 09:10:31 INFO  c.c.s.DriverServiceApplication - ================================================
+2026-05-07 09:10:31 INFO  c.c.s.DriverServiceApplication - SmartLogix Last-Mile Orchestration is STARTING
+2026-05-07 09:10:31 INFO  c.c.s.DriverServiceApplication - Base Package: com.cognizant.smartlogix
+2026-05-07 09:10:31 INFO  c.c.s.DriverServiceApplication - ================================================
+2026-05-08 11:23:35 INFO  c.c.smartlogix.SmartLogixApplication - Starting SmartLogixApplication using Java 21 with PID 13216 (C:\Users\2485193\Desktop\smart_logix_micro\backend\Manager_Service\target\classes started by 2485193 in C:\Users\2485193\Desktop\smart_logix_micro)
+2026-05-08 11:23:35 DEBUG c.c.smartlogix.SmartLogixApplication - Running with Spring Boot v4.0.4, Spring v7.0.6
+2026-05-08 11:23:35 INFO  c.c.smartlogix.SmartLogixApplication - The following 1 profile is active: "local"
+2026-05-08 11:23:44 INFO  c.c.smartlogix.SmartLogixApplication - Started SmartLogixApplication in 10.178 seconds (process running for 11.902)
+2026-05-08 11:23:44 INFO  c.c.smartlogix.SmartLogixApplication - ================================================
+2026-05-08 11:23:44 INFO  c.c.smartlogix.SmartLogixApplication - SmartLogix Last-Mile Orchestration is STARTING
+2026-05-08 11:23:44 INFO  c.c.smartlogix.SmartLogixApplication - Base Package: com.cognizant.smartlogix
+2026-05-08 11:23:44 INFO  c.c.smartlogix.SmartLogixApplication - ================================================
+2026-05-08 14:12:16 INFO  c.c.smartlogix.SmartLogixApplication - Starting SmartLogixApplication using Java 21 with PID 22248 (C:\Users\2485193\Desktop\smart_logix_micro\backend\Manager_Service\target\classes started by 2485193 in C:\Users\2485193\Desktop\smart_logix_micro)
+2026-05-08 14:12:16 DEBUG c.c.smartlogix.SmartLogixApplication - Running with Spring Boot v4.0.4, Spring v7.0.6
+2026-05-08 14:12:16 INFO  c.c.smartlogix.SmartLogixApplication - The following 1 profile is active: "local"
+2026-05-08 14:12:33 INFO  c.c.smartlogix.SmartLogixApplication - Started SmartLogixApplication in 17.738 seconds (process running for 21.266)
+2026-05-08 14:12:33 INFO  c.c.smartlogix.SmartLogixApplication - ================================================
+2026-05-08 14:12:33 INFO  c.c.smartlogix.SmartLogixApplication - SmartLogix Last-Mile Orchestration is STARTING
+2026-05-08 14:12:33 INFO  c.c.smartlogix.SmartLogixApplication - Base Package: com.cognizant.smartlogix
+2026-05-08 14:12:33 INFO  c.c.smartlogix.SmartLogixApplication - ================================================
+2026-05-07 10:10:52 INFO  c.c.s.ManifestServiceApplication - Starting ManifestServiceApplication using Java 21 with PID 30528 (C:\Projects\microservice\backend\manifest-service\target\classes started by 2485101 in C:\Projects\microservice)
+2026-05-07 10:10:52 DEBUG c.c.s.ManifestServiceApplication - Running with Spring Boot v4.0.4, Spring v7.0.6
+2026-05-07 10:10:52 INFO  c.c.s.ManifestServiceApplication - The following 1 profile is active: "local"
+2026-05-07 10:11:03 INFO  c.c.s.DriverServiceApplication - Starting DriverServiceApplication using Java 21 with PID 30628 (C:\Projects\microservice\backend\Driver_Service\target\classes started by 2485101 in C:\Projects\microservice)
+2026-05-07 10:11:03 DEBUG c.c.s.DriverServiceApplication - Running with Spring Boot v4.0.4, Spring v7.0.6
+2026-05-07 10:11:03 INFO  c.c.s.DriverServiceApplication - The following 1 profile is active: "local"
+2026-05-07 10:11:07 INFO  c.c.s.ManifestServiceApplication - Started ManifestServiceApplication in 15.53 seconds (process running for 17.323)
+2026-05-07 10:11:07 INFO  c.c.s.ManifestServiceApplication - ================================================
+2026-05-07 10:11:07 INFO  c.c.s.ManifestServiceApplication - SmartLogix Last-Mile Orchestration is STARTING
+2026-05-07 10:11:07 INFO  c.c.s.ManifestServiceApplication - Base Package: com.cognizant.smartlogix
+2026-05-07 10:11:07 INFO  c.c.s.ManifestServiceApplication - ================================================
+2026-05-08 14:28:56 INFO  c.c.s.ReportingServiceApplication - Starting ReportingServiceApplication using Java 21 with PID 33468 (C:\Users\2485208\Desktop\smartlogix_micro\backend\reporting-service\target\classes started by 2485208 in C:\Users\2485208\Desktop\smartlogix_micro)
+2026-05-08 14:28:56 DEBUG c.c.s.ReportingServiceApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-05-08 14:28:56 INFO  c.c.s.ReportingServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-05-08 14:31:10 INFO  c.c.s.ReportingServiceApplication - Starting ReportingServiceApplication using Java 21 with PID 27772 (C:\Users\2485208\Desktop\smartlogix_micro\backend\reporting-service\target\classes started by 2485208 in C:\Users\2485208\Desktop\smartlogix_micro)
+2026-05-08 14:31:10 DEBUG c.c.s.ReportingServiceApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-05-08 14:31:10 INFO  c.c.s.ReportingServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-05-08 14:31:13 INFO  c.c.s.ReportingServiceApplication - Started ReportingServiceApplication in 3.269 seconds (process running for 3.785)
+2026-05-08 14:31:13 INFO  c.c.s.ReportingServiceApplication - ================================================
+2026-05-08 14:31:13 INFO  c.c.s.ReportingServiceApplication - SmartLogix Last-Mile Orchestration is STARTING
+2026-05-08 14:31:13 INFO  c.c.s.ReportingServiceApplication - Base Package: com.cognizant.smartlogix
+2026-05-08 14:31:13 INFO  c.c.s.ReportingServiceApplication - ================================================
+2026-05-08 14:32:26 INFO  c.c.s.ReportingServiceApplication - Starting ReportingServiceApplication using Java 21 with PID 22076 (C:\Users\2485208\Desktop\smartlogix_micro\backend\reporting-service\target\classes started by 2485208 in C:\Users\2485208\Desktop\smartlogix_micro)
+2026-05-08 14:32:26 DEBUG c.c.s.ReportingServiceApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-05-08 14:32:26 INFO  c.c.s.ReportingServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-05-08 14:32:30 INFO  c.c.s.ReportingServiceApplication - Started ReportingServiceApplication in 3.96 seconds (process running for 4.644)
+2026-05-08 14:32:30 INFO  c.c.s.ReportingServiceApplication - ================================================
+2026-05-08 14:32:30 INFO  c.c.s.ReportingServiceApplication - SmartLogix Last-Mile Orchestration is STARTING
+2026-05-08 14:32:30 INFO  c.c.s.ReportingServiceApplication - Base Package: com.cognizant.smartlogix
+2026-05-08 14:32:30 INFO  c.c.s.ReportingServiceApplication - ================================================
+2026-05-08 14:33:23 INFO  c.c.s.ReportingServiceApplication - Starting ReportingServiceApplication using Java 21 with PID 8932 (C:\Users\2485208\Desktop\smartlogix_micro\backend\reporting-service\target\classes started by 2485208 in C:\Users\2485208\Desktop\smartlogix_micro)
+2026-05-08 14:33:23 DEBUG c.c.s.ReportingServiceApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-05-08 14:33:23 INFO  c.c.s.ReportingServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-05-08 14:33:26 INFO  c.c.s.ReportingServiceApplication - Started ReportingServiceApplication in 3.204 seconds (process running for 3.707)
+2026-05-08 14:33:26 INFO  c.c.s.ReportingServiceApplication - ================================================
+2026-05-08 14:33:26 INFO  c.c.s.ReportingServiceApplication - SmartLogix Last-Mile Orchestration is STARTING
+2026-05-08 14:33:26 INFO  c.c.s.ReportingServiceApplication - Base Package: com.cognizant.smartlogix
+2026-05-08 14:33:26 INFO  c.c.s.ReportingServiceApplication - ================================================
+2026-05-08 14:35:24 INFO  c.c.s.ReportingServiceApplication - Starting ReportingServiceApplication using Java 21 with PID 21336 (C:\Users\2485208\Desktop\smartlogix_micro\backend\reporting-service\target\classes started by 2485208 in C:\Users\2485208\Desktop\smartlogix_micro)
+2026-05-08 14:35:24 DEBUG c.c.s.ReportingServiceApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-05-08 14:35:24 INFO  c.c.s.ReportingServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-05-08 14:35:27 INFO  c.c.s.ReportingServiceApplication - Started ReportingServiceApplication in 3.724 seconds (process running for 4.251)
+2026-05-08 14:35:27 INFO  c.c.s.ReportingServiceApplication - ================================================
+2026-05-08 14:35:27 INFO  c.c.s.ReportingServiceApplication - SmartLogix Last-Mile Orchestration is STARTING
+2026-05-08 14:35:27 INFO  c.c.s.ReportingServiceApplication - Base Package: com.cognizant.smartlogix
+2026-05-08 14:35:27 INFO  c.c.s.ReportingServiceApplication - ================================================
+2026-05-08 14:38:24 INFO  c.c.s.ReportingServiceApplication - Starting ReportingServiceApplication using Java 21 with PID 19780 (C:\Users\2485208\Desktop\smartlogix_micro\backend\reporting-service\target\classes started by 2485208 in C:\Users\2485208\Desktop\smartlogix_micro)
+2026-05-08 14:38:24 DEBUG c.c.s.ReportingServiceApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-05-08 14:38:24 INFO  c.c.s.ReportingServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-05-08 14:38:27 INFO  c.c.s.ReportingServiceApplication - Started ReportingServiceApplication in 3.389 seconds (process running for 4.001)
+2026-05-08 14:38:27 INFO  c.c.s.ReportingServiceApplication - ================================================
+2026-05-08 14:38:27 INFO  c.c.s.ReportingServiceApplication - SmartLogix Last-Mile Orchestration is STARTING
+2026-05-08 14:38:27 INFO  c.c.s.ReportingServiceApplication - Base Package: com.cognizant.smartlogix
+2026-05-08 14:38:27 INFO  c.c.s.ReportingServiceApplication - ================================================
+2026-05-08 14:39:12 INFO  c.c.s.CarrierAdapterApplication - Starting CarrierAdapterApplication using Java 21 with PID 648 (C:\Users\2485208\Desktop\smartlogix_micro\backend\carrieradapter-service\target\classes started by 2485208 in C:\Users\2485208\Desktop\smartlogix_micro)
+2026-05-08 14:39:12 DEBUG c.c.s.CarrierAdapterApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-05-08 14:39:12 INFO  c.c.s.CarrierAdapterApplication - No active profile set, falling back to 1 default profile: "default"
+2026-05-08 14:43:44 INFO  c.c.s.ReportingServiceApplication - Starting ReportingServiceApplication using Java 21 with PID 20256 (C:\Users\2485208\Desktop\smartlogix_micro\backend\reporting-service\target\classes started by 2485208 in C:\Users\2485208\Desktop\smartlogix_micro)
+2026-05-08 14:43:44 DEBUG c.c.s.ReportingServiceApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-05-08 14:43:44 INFO  c.c.s.ReportingServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-05-08 14:43:47 INFO  c.c.s.ReportingServiceApplication - Started ReportingServiceApplication in 3.244 seconds (process running for 3.776)
+2026-05-08 14:43:47 INFO  c.c.s.ReportingServiceApplication - ================================================
+2026-05-08 14:43:47 INFO  c.c.s.ReportingServiceApplication - SmartLogix Last-Mile Orchestration is STARTING
+2026-05-08 14:43:47 INFO  c.c.s.ReportingServiceApplication - Base Package: com.cognizant.smartlogix
+2026-05-08 14:43:47 INFO  c.c.s.ReportingServiceApplication - ================================================
+2026-05-08 14:45:06 INFO  c.c.s.CarrierAdapterApplication - Starting CarrierAdapterApplication using Java 21 with PID 27880 (C:\Users\2485208\Desktop\smartlogix_micro\backend\carrieradapter-service\target\classes started by 2485208 in C:\Users\2485208\Desktop\smartlogix_micro)
+2026-05-08 14:45:06 DEBUG c.c.s.CarrierAdapterApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-05-08 14:45:06 INFO  c.c.s.CarrierAdapterApplication - No active profile set, falling back to 1 default profile: "default"
+2026-05-08 14:52:29 INFO  c.c.s.CarrierAdapterApplication - Starting CarrierAdapterApplication using Java 21 with PID 13104 (C:\Users\2485208\Desktop\smartlogix_micro\backend\carrieradapter-service\target\classes started by 2485208 in C:\Users\2485208\Desktop\smartlogix_micro)
+2026-05-08 14:52:29 DEBUG c.c.s.CarrierAdapterApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-05-08 14:52:29 INFO  c.c.s.CarrierAdapterApplication - No active profile set, falling back to 1 default profile: "default"
+2026-05-08 14:55:07 INFO  c.c.s.CarrierAdapterApplication - Starting CarrierAdapterApplication using Java 21 with PID 31484 (C:\Users\2485208\Desktop\smartlogix_micro\backend\carrieradapter-service\target\classes started by 2485208 in C:\Users\2485208\Desktop\smartlogix_micro)
+2026-05-08 14:55:07 DEBUG c.c.s.CarrierAdapterApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-05-08 14:55:07 INFO  c.c.s.CarrierAdapterApplication - No active profile set, falling back to 1 default profile: "default"
+2026-05-08 14:57:49 INFO  c.c.s.CarrierAdapterApplication - Starting CarrierAdapterApplication using Java 21 with PID 21664 (C:\Users\2485208\Desktop\smartlogix_micro\backend\carrieradapter-service\target\classes started by 2485208 in C:\Users\2485208\Desktop\smartlogix_micro)
+2026-05-08 14:57:49 DEBUG c.c.s.CarrierAdapterApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-05-08 14:57:49 INFO  c.c.s.CarrierAdapterApplication - No active profile set, falling back to 1 default profile: "default"
+2026-05-08 15:00:36 INFO  c.c.s.CarrierAdapterApplication - Starting CarrierAdapterApplication using Java 21 with PID 11996 (C:\Users\2485208\Desktop\smartlogix_micro\backend\carrieradapter-service\target\classes started by 2485208 in C:\Users\2485208\Desktop\smartlogix_micro)
+2026-05-08 15:00:36 DEBUG c.c.s.CarrierAdapterApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-05-08 15:00:36 INFO  c.c.s.CarrierAdapterApplication - No active profile set, falling back to 1 default profile: "default"
+2026-05-08 15:02:03 INFO  c.c.s.CarrierAdapterApplication - Starting CarrierAdapterApplication using Java 21 with PID 23304 (C:\Users\2485208\Desktop\smartlogix_micro\backend\carrieradapter-service\target\classes started by 2485208 in C:\Users\2485208\Desktop\smartlogix_micro)
+2026-05-08 15:02:03 DEBUG c.c.s.CarrierAdapterApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-05-08 15:02:03 INFO  c.c.s.CarrierAdapterApplication - No active profile set, falling back to 1 default profile: "default"
+2026-05-08 15:05:49 INFO  c.c.s.CarrierAdapterApplication - Starting CarrierAdapterApplication using Java 21 with PID 11700 (C:\Users\2485208\Desktop\smartlogix_micro\backend\carrieradapter-service\target\classes started by 2485208 in C:\Users\2485208\Desktop\smartlogix_micro)
+2026-05-08 15:05:49 DEBUG c.c.s.CarrierAdapterApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-05-08 15:05:49 INFO  c.c.s.CarrierAdapterApplication - No active profile set, falling back to 1 default profile: "default"
+2026-05-08 15:07:27 INFO  c.c.s.CarrierAdapterApplication - Starting CarrierAdapterApplication using Java 21 with PID 26824 (C:\Users\2485208\Desktop\smartlogix_micro\backend\carrieradapter-service\target\classes started by 2485208 in C:\Users\2485208\Desktop\smartlogix_micro)
+2026-05-08 15:07:27 DEBUG c.c.s.CarrierAdapterApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-05-08 15:07:27 INFO  c.c.s.CarrierAdapterApplication - No active profile set, falling back to 1 default profile: "default"
+2026-05-08 15:07:31 INFO  c.c.s.CarrierAdapterApplication - Started CarrierAdapterApplication in 4.826 seconds (process running for 5.674)
+2026-05-08 15:07:31 INFO  c.c.s.CarrierAdapterApplication - ================================================
+2026-05-08 15:07:31 INFO  c.c.s.CarrierAdapterApplication - Carrier Adapter Service is STARTING
+2026-05-08 15:07:31 INFO  c.c.s.CarrierAdapterApplication - Base Package: com.cognizant.carrieradapterservice
+2026-05-08 15:07:31 INFO  c.c.s.CarrierAdapterApplication - ================================================
+2026-05-08 15:20:06 INFO  c.c.s.ReportingServiceApplication - Starting ReportingServiceApplication using Java 21 with PID 6392 (C:\Users\2485208\Desktop\smartlogix_micro\backend\reporting-service\target\classes started by 2485208 in C:\Users\2485208\Desktop\smartlogix_micro)
+2026-05-08 15:20:06 DEBUG c.c.s.ReportingServiceApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-05-08 15:20:06 INFO  c.c.s.ReportingServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-05-08 15:20:11 INFO  c.c.s.ReportingServiceApplication - Started ReportingServiceApplication in 5.758 seconds (process running for 6.784)
+2026-05-08 15:20:11 INFO  c.c.s.ReportingServiceApplication - ================================================
+2026-05-08 15:20:11 INFO  c.c.s.ReportingServiceApplication - SmartLogix Last-Mile Orchestration is STARTING
+2026-05-08 15:20:11 INFO  c.c.s.ReportingServiceApplication - Base Package: com.cognizant.smartlogix
+2026-05-08 15:20:11 INFO  c.c.s.ReportingServiceApplication - ================================================
+2026-05-08 15:21:47 INFO  c.c.s.ReportingServiceApplication - Starting ReportingServiceApplication using Java 21 with PID 2152 (C:\Users\2485208\Desktop\smartlogix_micro\backend\reporting-service\target\classes started by 2485208 in C:\Users\2485208\Desktop\smartlogix_micro)
+2026-05-08 15:21:47 DEBUG c.c.s.ReportingServiceApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-05-08 15:21:47 INFO  c.c.s.ReportingServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-05-08 15:21:52 INFO  c.c.s.ReportingServiceApplication - Started ReportingServiceApplication in 5.651 seconds (process running for 6.724)
+2026-05-08 15:21:52 INFO  c.c.s.ReportingServiceApplication - ================================================
+2026-05-08 15:21:52 INFO  c.c.s.ReportingServiceApplication - SmartLogix Last-Mile Orchestration is STARTING
+2026-05-08 15:21:52 INFO  c.c.s.ReportingServiceApplication - Base Package: com.cognizant.smartlogix
+2026-05-08 15:21:52 INFO  c.c.s.ReportingServiceApplication - ================================================
+2026-05-08 15:29:34 INFO  c.c.s.CarrierAdapterApplication - Starting CarrierAdapterApplication using Java 21 with PID 29380 (C:\Users\2485208\Desktop\smartlogix_micro\backend\carrieradapter-service\target\classes started by 2485208 in C:\Users\2485208\Desktop\smartlogix_micro)
+2026-05-08 15:29:34 DEBUG c.c.s.CarrierAdapterApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-05-08 15:29:34 INFO  c.c.s.CarrierAdapterApplication - No active profile set, falling back to 1 default profile: "default"
+2026-05-08 15:29:39 INFO  c.c.s.CarrierAdapterApplication - Started CarrierAdapterApplication in 6.211 seconds (process running for 7.322)
+2026-05-08 15:29:39 INFO  c.c.s.CarrierAdapterApplication - ================================================
+2026-05-08 15:29:39 INFO  c.c.s.CarrierAdapterApplication - Carrier Adapter Service is STARTING
+2026-05-08 15:29:39 INFO  c.c.s.CarrierAdapterApplication - Base Package: com.cognizant.carrieradapterservice
+2026-05-08 15:29:39 INFO  c.c.s.CarrierAdapterApplication - ================================================
+2026-05-08 21:20:38 INFO  c.c.s.DriverServiceApplication - Starting DriverServiceApplication using Java 21 with PID 352 (C:\Projects\microservice\backend\Driver_Service\target\classes started by 2485101 in C:\Projects\microservice)
+2026-05-08 21:20:38 DEBUG c.c.s.DriverServiceApplication - Running with Spring Boot v4.0.4, Spring v7.0.6
+2026-05-08 21:20:38 INFO  c.c.s.DriverServiceApplication - The following 1 profile is active: "local"
+2026-05-08 21:22:25 INFO  c.c.s.ManifestServiceApplication - Starting ManifestServiceApplication using Java 21 with PID 3584 (C:\Projects\microservice\backend\manifest-service\target\classes started by 2485101 in C:\Projects\microservice)
+2026-05-08 21:22:25 DEBUG c.c.s.ManifestServiceApplication - Running with Spring Boot v4.0.4, Spring v7.0.6
+2026-05-08 21:22:25 INFO  c.c.s.ManifestServiceApplication - The following 1 profile is active: "local"
+2026-05-08 21:22:36 INFO  c.c.s.ManifestServiceApplication - Started ManifestServiceApplication in 11.969 seconds (process running for 13.835)
+2026-05-08 21:22:36 INFO  c.c.s.ManifestServiceApplication - ================================================
+2026-05-08 21:22:36 INFO  c.c.s.ManifestServiceApplication - SmartLogix Last-Mile Orchestration is STARTING
+2026-05-08 21:22:36 INFO  c.c.s.ManifestServiceApplication - Base Package: com.cognizant.smartlogix
+2026-05-08 21:22:36 INFO  c.c.s.ManifestServiceApplication - ================================================
+2026-05-11 15:13:43 INFO  c.c.s.ManifestServiceApplication - The following 1 profile is active: "local"
+2026-05-11 15:13:44 INFO  c.c.s.ManifestServiceApplication - The following 1 profile is active: "local"
+2026-05-11 15:15:21 INFO  c.c.s.ManifestServiceApplication - The following 1 profile is active: "local"
+2026-05-11 15:33:29 INFO  c.c.s.ManifestServiceApplication - The following 1 profile is active: "local"
+2026-05-11 15:35:11 INFO  c.c.s.ManifestServiceApplication - The following 1 profile is active: "local"
+2026-05-11 15:35:25 INFO  c.c.s.ManifestServiceApplication - Started ManifestServiceApplication in 15.913 seconds (process running for 17.551)
+2026-05-11 15:35:25 INFO  c.c.s.ManifestServiceApplication - ================================================
+2026-05-11 15:35:25 INFO  c.c.s.ManifestServiceApplication - SmartLogix Last-Mile Orchestration is STARTING
+2026-05-11 15:35:25 INFO  c.c.s.ManifestServiceApplication - Base Package: com.cognizant.smartlogix
+2026-05-11 15:35:25 INFO  c.c.s.ManifestServiceApplication - ================================================
+2026-05-11 15:37:25 INFO  c.c.s.ManifestServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-05-11 15:37:40 INFO  c.c.s.ManifestServiceApplication - Started ManifestServiceApplication in 16.639 seconds (process running for 18.125)
+2026-05-11 15:37:40 INFO  c.c.s.ManifestServiceApplication - ================================================
+2026-05-11 15:37:40 INFO  c.c.s.ManifestServiceApplication - SmartLogix Last-Mile Orchestration is STARTING
+2026-05-11 15:37:40 INFO  c.c.s.ManifestServiceApplication - Base Package: com.cognizant.smartlogix
+2026-05-11 15:37:40 INFO  c.c.s.ManifestServiceApplication - ================================================
+2026-05-11 15:39:58 INFO  c.c.s.ManifestServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-05-11 15:40:13 INFO  c.c.s.ManifestServiceApplication - Started ManifestServiceApplication in 17.336 seconds (process running for 18.717)
+2026-05-11 15:40:13 INFO  c.c.s.ManifestServiceApplication - ================================================
+2026-05-11 15:40:13 INFO  c.c.s.ManifestServiceApplication - SmartLogix Last-Mile Orchestration is STARTING
+2026-05-11 15:40:13 INFO  c.c.s.ManifestServiceApplication - Base Package: com.cognizant.smartlogix
+2026-05-11 15:40:13 INFO  c.c.s.ManifestServiceApplication - ================================================
+2026-05-11 15:41:17 INFO  c.c.s.ManifestServiceApplication - The following 1 profile is active: "manifest-service"
+2026-05-11 15:41:32 INFO  c.c.s.ManifestServiceApplication - Started ManifestServiceApplication in 17.022 seconds (process running for 18.093)
+2026-05-11 15:41:32 INFO  c.c.s.ManifestServiceApplication - ================================================
+2026-05-11 15:41:32 INFO  c.c.s.ManifestServiceApplication - SmartLogix Last-Mile Orchestration is STARTING
+2026-05-11 15:41:32 INFO  c.c.s.ManifestServiceApplication - Base Package: com.cognizant.smartlogix
+2026-05-11 15:41:32 INFO  c.c.s.ManifestServiceApplication - ================================================
+2026-05-11 15:44:40 INFO  c.c.s.ManifestServiceApplication - The following 1 profile is active: "manifest-service"
+2026-05-11 15:44:54 INFO  c.c.s.ManifestServiceApplication - Started ManifestServiceApplication in 16.702 seconds (process running for 17.793)
+2026-05-11 15:44:54 INFO  c.c.s.ManifestServiceApplication - ================================================
+2026-05-11 15:44:54 INFO  c.c.s.ManifestServiceApplication - SmartLogix Last-Mile Orchestration is STARTING
+2026-05-11 15:44:54 INFO  c.c.s.ManifestServiceApplication - Base Package: com.cognizant.smartlogix
+2026-05-11 15:44:54 INFO  c.c.s.ManifestServiceApplication - ================================================
+2026-05-11 16:02:49 INFO  c.c.s.ManifestServiceApplication - The following 1 profile is active: "manifest-service"
+2026-05-11 16:02:59 INFO  c.c.s.ManifestServiceApplication - Started ManifestServiceApplication in 10.882 seconds (process running for 12.005)
+2026-05-11 16:02:59 INFO  c.c.s.ManifestServiceApplication - ================================================
+2026-05-11 16:02:59 INFO  c.c.s.ManifestServiceApplication - SmartLogix Last-Mile Orchestration is STARTING
+2026-05-11 16:02:59 INFO  c.c.s.ManifestServiceApplication - Base Package: com.cognizant.smartlogix
+2026-05-11 16:02:59 INFO  c.c.s.ManifestServiceApplication - ================================================
+2026-05-11 16:16:05 INFO  c.c.s.CarrierAdapterApplication - The following 1 profile is active: "carrieradapter-service"
+2026-05-11 16:17:39 INFO  c.c.s.CarrierAdapterApplication - The following 1 profile is active: "carrieradapter-service"
+2026-05-11 16:17:43 INFO  c.c.s.CarrierAdapterApplication - Started CarrierAdapterApplication in 5.579 seconds (process running for 6.737)
+2026-05-11 16:17:43 INFO  c.c.s.CarrierAdapterApplication - ================================================
+2026-05-11 16:17:43 INFO  c.c.s.CarrierAdapterApplication - Carrier Adapter Service is STARTING
+2026-05-11 16:17:43 INFO  c.c.s.CarrierAdapterApplication - Base Package: com.cognizant.carrieradapterservice
+2026-05-11 16:17:43 INFO  c.c.s.CarrierAdapterApplication - ================================================
+2026-05-11 16:18:46 INFO  c.c.s.CarrierServiceApplication - The following 1 profile is active: "carrier-service"
+2026-05-11 16:19:10 INFO  c.c.s.CarrierServiceApplication - The following 1 profile is active: "carrier-service"
+2026-05-11 16:20:53 INFO  c.c.s.CarrierServiceApplication - The following 1 profile is active: "carrier-service"
+2026-05-11 16:20:55 DEBUG c.c.s.security.JwtAuthFilter - Filter 'jwtAuthFilter' configured for use
+2026-05-11 16:20:58 INFO  c.c.s.CarrierServiceApplication - Started CarrierServiceApplication in 6.516 seconds (process running for 7.474)
+2026-05-11 16:22:10 INFO  c.c.s.DriverServiceApplication - The following 1 profile is active: "driver-service"
+2026-05-11 16:22:17 INFO  c.c.s.DriverServiceApplication - Started DriverServiceApplication in 8.817 seconds (process running for 9.838)
+2026-05-11 16:22:17 INFO  c.c.s.DriverServiceApplication - ================================================
+2026-05-11 16:22:17 INFO  c.c.s.DriverServiceApplication - SmartLogix Last-Mile Orchestration is STARTING
+2026-05-11 16:22:17 INFO  c.c.s.DriverServiceApplication - Base Package: com.cognizant.smartlogix
+2026-05-11 16:22:17 INFO  c.c.s.DriverServiceApplication - ================================================
+2026-05-11 16:24:17 INFO  c.c.s.AuthServiceApplication - The following 1 profile is active: "auth-service"
+2026-05-11 16:24:19 DEBUG c.c.smartlogix.security.JwtFilter - Filter 'jwtFilter' configured for use
+2026-05-11 16:24:23 INFO  c.c.s.AuthServiceApplication - Started AuthServiceApplication in 6.926 seconds (process running for 7.843)
+2026-05-11 16:25:54 INFO  c.c.smartlogix.SmartLogixApplication - The following 1 profile is active: "manager-service"
+2026-05-11 16:26:27 INFO  c.c.smartlogix.SmartLogixApplication - The following 1 profile is active: "manager-service"
+2026-05-11 16:29:08 INFO  c.c.smartlogix.SmartLogixApplication - The following 1 profile is active: "manager-service"
+2026-05-11 16:29:13 INFO  c.c.smartlogix.SmartLogixApplication - Started SmartLogixApplication in 5.742 seconds (process running for 6.788)
+2026-05-11 16:29:13 INFO  c.c.smartlogix.SmartLogixApplication - ================================================
+2026-05-11 16:29:13 INFO  c.c.smartlogix.SmartLogixApplication - SmartLogix Last-Mile Orchestration is STARTING
+2026-05-11 16:29:13 INFO  c.c.smartlogix.SmartLogixApplication - Base Package: com.cognizant.smartlogix
+2026-05-11 16:29:13 INFO  c.c.smartlogix.SmartLogixApplication - ================================================
+2026-05-11 16:30:15 INFO  c.c.s.PrincingRuleApplication - The following 1 profile is active: "pricingrule-service"
+2026-05-11 16:30:23 INFO  c.c.s.PrincingRuleApplication - Started PrincingRuleApplication in 10.003 seconds (process running for 10.955)
+2026-05-11 16:30:23 INFO  c.c.s.PrincingRuleApplication - ================================================
+2026-05-11 16:30:23 INFO  c.c.s.PrincingRuleApplication - SmartLogix Last-Mile Orchestration is STARTING
+2026-05-11 16:30:23 INFO  c.c.s.PrincingRuleApplication - Base Package: com.cognizant.smartlogix
+2026-05-11 16:30:23 INFO  c.c.s.PrincingRuleApplication - ================================================
+2026-05-11 16:31:35 INFO  c.c.s.ReportingServiceApplication - The following 1 profile is active: "reporting-service"
+2026-05-11 16:31:40 INFO  c.c.s.ReportingServiceApplication - Started ReportingServiceApplication in 5.95 seconds (process running for 6.858)
+2026-05-11 16:31:40 INFO  c.c.s.ReportingServiceApplication - ================================================
+2026-05-11 16:31:40 INFO  c.c.s.ReportingServiceApplication - SmartLogix Last-Mile Orchestration is STARTING
+2026-05-11 16:31:40 INFO  c.c.s.ReportingServiceApplication - Base Package: com.cognizant.smartlogix
+2026-05-11 16:31:40 INFO  c.c.s.ReportingServiceApplication - ================================================

@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: manifest-service
+  profiles:
+    active: manifest-service
+  config:
+    import: "optional:configserver:http://localhost:8888"
+  main:
+    allow-bean-definition-overriding: true
+  flyway:
+    validate-on-migrate: false
+  jpa:
+    hibernate:
+      naming:
+        physical-strategy: org.hibernate.boot.model.naming.PhysicalNamingStrategyStandardImpl
+
+server:
+  port: 8085
+
+jwt:
+  secret: SmartLogixMember2SecretKey2024XYZABCDEFabcdef
+  expiration: 86400000

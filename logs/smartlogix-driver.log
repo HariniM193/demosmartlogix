@@ -1,0 +1,34 @@
+2026-05-28 08:13:11 INFO  c.c.s.ReportingServiceApplication - The following 1 profile is active: "reporting-service"
+2026-05-28 08:13:15 DEBUG c.c.s.security.HeaderAuthFilter - Filter 'headerAuthFilter' configured for use
+2026-05-28 08:14:31 INFO  c.c.s.ReportingServiceApplication - The following 1 profile is active: "reporting-service"
+2026-05-28 08:14:35 DEBUG c.c.s.security.HeaderAuthFilter - Filter 'headerAuthFilter' configured for use
+2026-05-28 08:14:42 INFO  c.c.s.ReportingServiceApplication - Started ReportingServiceApplication in 12.306 seconds (process running for 13.702)
+2026-05-28 08:14:42 INFO  c.c.s.ReportingServiceApplication - ================================================
+2026-05-28 08:14:42 INFO  c.c.s.ReportingServiceApplication - SmartLogix Last-Mile Orchestration is STARTING
+2026-05-28 08:14:42 INFO  c.c.s.ReportingServiceApplication - Base Package: com.cognizant.smartlogix
+2026-05-28 08:14:42 INFO  c.c.s.ReportingServiceApplication - ================================================
+2026-05-28 08:16:52 ERROR c.c.s.controller.KpiController - Reporting Service operation failed. Reason: No fallback available.
+2026-05-28 08:16:52 ERROR c.c.s.controller.KpiController - Reporting Service operation failed. Reason: No fallback available.
+2026-05-28 08:17:10 ERROR c.c.s.controller.KpiController - Reporting Service operation failed. Reason: No fallback available.
+2026-05-28 08:17:10 ERROR c.c.s.controller.KpiController - Reporting Service operation failed. Reason: No fallback available.
+2026-05-28 08:17:19 ERROR c.c.s.controller.KpiController - Reporting Service operation failed. Reason: No fallback available.
+2026-05-28 08:17:19 ERROR c.c.s.controller.KpiController - Reporting Service operation failed. Reason: No fallback available.
+2026-05-28 08:17:22 ERROR c.c.s.controller.KpiController - Reporting Service operation failed. Reason: No fallback available.
+2026-05-28 08:17:22 ERROR c.c.s.controller.KpiController - Reporting Service operation failed. Reason: No fallback available.
+2026-05-28 08:17:46 ERROR c.c.s.controller.KpiController - Reporting Service operation failed. Reason: No fallback available.
+2026-05-28 08:18:16 ERROR c.c.s.controller.KpiController - Reporting Service operation failed. Reason: No fallback available.
+2026-05-28 08:18:17 ERROR c.c.s.controller.KpiController - Reporting Service operation failed. Reason: No fallback available.
+2026-05-28 08:32:14 ERROR c.c.s.controller.KpiController - Reporting Service operation failed. Reason: No fallback available.
+2026-05-28 08:32:14 ERROR c.c.s.controller.KpiController - Reporting Service operation failed. Reason: No fallback available.
+2026-05-28 08:32:19 ERROR c.c.s.controller.KpiController - Reporting Service operation failed. Reason: No fallback available.
+2026-05-28 08:32:19 ERROR c.c.s.controller.KpiController - Reporting Service operation failed. Reason: No fallback available.
+2026-05-28 08:33:11 ERROR c.c.s.controller.KpiController - Reporting Service operation failed. Reason: No fallback available.
+2026-05-28 08:33:11 ERROR c.c.s.controller.KpiController - Reporting Service operation failed. Reason: No fallback available.
+2026-05-28 08:34:58 ERROR c.c.s.controller.KpiController - Reporting Service operation failed. Reason: No fallback available.
+2026-05-28 08:34:58 ERROR c.c.s.controller.KpiController - Reporting Service operation failed. Reason: No fallback available.
+2026-05-28 08:38:55 ERROR c.c.s.controller.KpiController - Reporting Service operation failed. Reason: No fallback available.
+2026-05-28 08:38:55 ERROR c.c.s.controller.KpiController - Reporting Service operation failed. Reason: No fallback available.
+2026-05-28 08:40:29 ERROR c.c.s.controller.KpiController - Reporting Service operation failed. Reason: No fallback available.
+2026-05-28 08:40:29 ERROR c.c.s.controller.KpiController - Reporting Service operation failed. Reason: No fallback available.
+2026-05-28 08:40:40 ERROR c.c.s.controller.KpiController - Reporting Service operation failed. Reason: No fallback available.
+2026-05-28 08:40:40 ERROR c.c.s.controller.KpiController - Reporting Service operation failed. Reason: No fallback available.

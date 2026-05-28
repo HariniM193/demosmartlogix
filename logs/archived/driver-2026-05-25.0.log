@@ -1,0 +1,25 @@
+2026-05-25 14:20:22 INFO  c.c.s.CarrierAdapterApplication - The following 1 profile is active: "carrieradapter-service"
+2026-05-25 14:20:26 DEBUG c.c.smartlogix.security.JwtFilter - Filter 'jwtFilter' configured for use
+2026-05-25 14:20:33 INFO  c.c.s.CarrierAdapterApplication - Started CarrierAdapterApplication in 12.665 seconds (process running for 14.547)
+2026-05-25 14:20:33 INFO  c.c.s.CarrierAdapterApplication - ================================================
+2026-05-25 14:20:33 INFO  c.c.s.CarrierAdapterApplication - Carrier Adapter Service is STARTING
+2026-05-25 14:20:33 INFO  c.c.s.CarrierAdapterApplication - Base Package: com.cognizant.carrieradapterservice
+2026-05-25 14:20:33 INFO  c.c.s.CarrierAdapterApplication - ================================================
+2026-05-25 14:56:33 INFO  c.c.s.PrincingRuleApplication - The following 1 profile is active: "pricingrule-service"
+2026-05-25 14:58:08 INFO  c.c.s.PrincingRuleApplication - The following 1 profile is active: "pricingrule-service"
+2026-05-25 14:58:11 DEBUG c.c.smartlogix.security.JwtFilter - Filter 'jwtFilter' configured for use
+2026-05-25 14:58:17 INFO  c.c.s.PrincingRuleApplication - Started PrincingRuleApplication in 10.486 seconds (process running for 11.405)
+2026-05-25 14:58:17 INFO  c.c.s.PrincingRuleApplication - ================================================
+2026-05-25 14:58:17 INFO  c.c.s.PrincingRuleApplication - SmartLogix Last-Mile Orchestration is STARTING
+2026-05-25 14:58:17 INFO  c.c.s.PrincingRuleApplication - Base Package: com.cognizant.smartlogix
+2026-05-25 14:58:17 INFO  c.c.s.PrincingRuleApplication - ================================================
+2026-05-25 15:00:17 INFO  c.c.s.s.i.CarrierBookingServiceImpl - Starting booking process for fulfillment: f-007
+2026-05-25 15:00:35 INFO  c.c.s.s.i.CarrierBookingServiceImpl - Carrier booking #2 status updated → DELIVERED
+2026-05-25 15:00:35 INFO  c.c.s.s.i.CarrierBookingServiceImpl - Fulfillment f-007 status synced → DELIVERED (carrier booking #2)
+2026-05-25 15:00:42 INFO  c.c.s.s.i.CarrierBookingServiceImpl - Carrier booking #2 status updated → COMPLETED
+2026-05-25 15:00:42 INFO  c.c.s.s.i.CarrierBookingServiceImpl - Fulfillment f-007 status synced → DELIVERED (carrier booking #2)
+2026-05-25 15:03:17 WARN  c.c.s.s.UniversalRoleInterceptor - 403 Forbidden: User customer@smartlogix.io with roles [CUSTOMER] attempted to access /api/returns
+2026-05-25 15:03:17 WARN  c.c.s.s.UniversalRoleInterceptor - 403 Forbidden: User customer@smartlogix.io with roles [CUSTOMER] attempted to access /api/returns
+2026-05-25 16:24:23 ERROR c.c.s.c.CarrierSettlementController - Pricing-rule service failed. Reason: Text '2026-05-24T10:54:00.000Z' could not be parsed, unparsed text found at index 23
+2026-05-25 16:31:32 INFO  c.c.s.s.i.CarrierSettlementServiceImpl - Generating settlement for carrier C-001 — 2 bookings in period 2026-05-01T00:00 → 2026-05-31T23:59:59
+2026-05-25 16:31:32 INFO  c.c.s.s.i.CarrierSettlementServiceImpl - Settlement generated for carrier C-001 — gross=1300.00 fees=130.00 commissions=65.00 net=1105.00 status=GENERATED

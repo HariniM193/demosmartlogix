@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: manager-service
+  profiles:
+    active: manager-service
+  config:
+    import: "optional:configserver:http://localhost:8888"
+  main:
+    allow-bean-definition-overriding: true
+
+server:
+  port: 8084
+jwt:
+  secret: SmartLogixMember2SecretKey2024XYZABCDEFabcdef
+  expiration: 86400000

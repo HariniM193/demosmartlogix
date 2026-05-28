@@ -1,0 +1,116 @@
+# ==========================================================
+# GLOBAL SETTINGS (Applies to ALL services automatically)
+# ==========================================================
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+  instance:
+    prefer-ip-address: true
+
+spring:
+  # SHARED DATABASE CREDENTIALS
+  datasource:
+    username: root
+    password: 20042001
+    hikari:
+      maximum-pool-size: 10
+
+  # SHARED FEIGN/CIRCUIT BREAKER SETTINGS
+  cloud:
+    openfeign:
+      circuitbreaker:
+        enabled: true
+
+  # SHARED HIBERNATE/JPA SETTINGS (Moved under spring:)
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    open-in-view: false
+
+  # SHARED FLYWAY SETTINGS (Moved under spring:)
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    baseline-on-migrate: true
+    out-of-order: true
+
+# TRUE ROOT LEVEL KEYS (These belong outside of spring:)
+jwt:
+  secret: "SmartLogixMember2SecretKey2024XYZABCDEFabcdef"
+  expiration: 86400000
+
+# RESILIENCE4J GLOBAL DEFAULTS
+resilience4j:
+  circuitbreaker:
+    configs:
+      default:
+        registerHealthIndicator: false
+        slidingWindowSize: 10
+        minimumNumberOfCalls: 5
+        permittedNumberOfCallsInHalfOpenState: 3
+        waitDurationInOpenState: 10s
+        failureRateThreshold: 50
+    instances:
+      manager-service:
+        baseConfig: default
+      driver-service:
+        baseConfig: default
+      manifest-service:
+        baseConfig: default
+      carrier-service:
+        baseConfig: default
+      pricingrule-service:
+        baseConfig: default
+      carrieradapter-service:
+        baseConfig: default
+      reporting-service:
+        baseConfig: default
+      auth-service:
+        baseConfig: default
+
+# ACTUATOR FOR MONITORING
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health, info, circuitbreakers
+  endpoint:
+    health:
+      show-details: always
+
+# ==========================================================
+# SERVICE-SPECIFIC PROFILES (Database URL Overrides)
+# ==========================================================
+---
+spring.config.activate.on-profile: manager-service
+spring.datasource.url: jdbc:mysql://localhost:3306/smartlogix_manager2?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+
+---
+spring.config.activate.on-profile: driver-service
+spring.datasource.url: jdbc:mysql://localhost:3306/smartlogix_driver2?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+
+---
+spring.config.activate.on-profile: manifest-service
+spring.datasource.url: jdbc:mysql://localhost:3306/smartlogix_manifest2?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+
+---
+spring.config.activate.on-profile: carrier-service
+spring.datasource.url: jdbc:mysql://localhost:3306/smartlogix_carrier2?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+
+---
+spring.config.activate.on-profile: pricingrule-service
+spring.datasource.url: jdbc:mysql://localhost:3306/smartlogix_pricing2?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+
+---
+spring.config.activate.on-profile: carrieradapter-service
+spring.datasource.url: jdbc:mysql://localhost:3306/smartlogix_adapter2?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+
+---
+spring.config.activate.on-profile: reporting-service
+spring.datasource.url: jdbc:mysql://localhost:3306/smartlogix_reporting2?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+
+---
+spring.config.activate.on-profile: auth-service
+spring.datasource.url: jdbc:mysql://localhost:3306/smartlogix_auth2?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true

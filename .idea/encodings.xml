@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/backend/CarrierService/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/Driver_Service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/Manager_Service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/api-gateway/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/carrieradapter-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/config-server/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/fleetSecuritymodule/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/manifest-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/pricingrule-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/reporting-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/service-registry/src/main/java" charset="UTF-8" />
+  </component>
+</project>
